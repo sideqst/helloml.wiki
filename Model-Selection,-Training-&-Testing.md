@@ -1,0 +1,36 @@
+# Choosing a Model
+
+HelloML currently supports 3 models which are typically used for categorical prediction. You can define which model to use by running one of the following lines of code:
+```python
+mymodel = HelloModel('Logistic Regression')
+mymodel = HelloModel('Decision Tree')
+mymodel = HelloModel('K-Nearest Neighbours')
+```
+
+Upon initialisation, the requirements of the model will be displayed. To avoid errors, any data fed to these models should meet the requirements.
+
+These are based on the default `sklearn.linear_model.LogisticRegression`, `sklearn.tree.DecisionTreeClassifier` and `sklearn.neighbors.KNeighborsClassifier` models.
+
+# Training the Model
+
+You can train your model using the following:
+```python
+mymodel.train(mydata)
+```
+where `mydata` can be any `HelloDataset` object with data loaded. The data must meet the requirements.
+
+# Testing the Model
+
+You can test your model's performance on the loaded dataset with the following:
+```python
+mymodel.test(mydata)
+```
+This will give you a quick idea of your model's performance by outputting its accuracy score (the % of predictions that were correct out of all predictions). Note that HelloML does not currently support outputting precision, recall, or the F<sub>1</sub> score (the harmonic mean of both precision and recall).
+
+If you would like to change the dataset used for testing, simply load a different CSV file using 
+```python
+mydata.load('path/to_your/data.csv')
+```
+then re-run your engineering and cleaning code. Then, skip the training step and run the `test` method. 
+
+Importantly, you do not want to re-run model training as this will train on your testing data. Usually, we do not want the model to have seen the data we are testing on.  This would allow the model to "cheat" by learning patterns in only the testing data. We want the model to learn and perform well on unseen data, therefore it's best to compare model performance on testing (i.e. unseen) data.

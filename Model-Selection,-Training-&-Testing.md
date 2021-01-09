@@ -33,4 +33,4 @@ mydata.load('path/to_your/data.csv')
 ```
 then re-run your engineering and cleaning code. Then, skip the training step and run the `test` method. 
 
-Importantly, you do not want to re-run model training as this will train on your testing data. Usually, we do not want the model to have seen the data we are testing on.  This would allow the model to "cheat" by learning patterns in only the testing data. We want the model to learn and perform well on unseen data, therefore it's best to compare model performance on testing (i.e. unseen) data.
+Importantly, you do not want to re-run model training as this will train on your testing data. Usually, we do not want the model to train and test on the same data. This would allow the model to "cheat" by learning patterns specific to the testing data. We want the model to learn and perform well on unseen data, therefore it's better to ensure that the testing data is not included in the training data.

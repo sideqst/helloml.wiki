@@ -1,4 +1,4 @@
-# Loading a Dataset
+# Loading a Dataset
 
 First, we need to use the `HelloML` class to initialise the dataset object.
 
@@ -8,14 +8,14 @@ from helloml import HelloDataset, HelloModel
 mydata = HelloDataset()
 ```
 
-We then tell the object where to find and load the desired dataset. Currently, only paths to CSV files are supported.
+We then tell the object where to find and load the desired dataset. Currently, only paths to CSV files are supported, and we recommending using this library on structured datasets (i.e. tabular data).
 ```
 mydata.load('path/to_your/data.csv')
 ```
 
 Using the class `HelloDataset`, we can perform a set of dataset operations.
 
-# Exploring a Dataset
+# Exploring the Dataset
 We can take a look into the dataset by running:
 ```python
 mydata.explore()

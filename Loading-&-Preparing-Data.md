@@ -1,6 +1,8 @@
 # Loading a Dataset
 
-First, we need to use the `HelloML` class to initialise the dataset object.
+Almost everything in Python is an object, with its own properties and methods (i.e. functions). A class is like a "blueprint" for creating objects. An object in Python is an instance of a class. In HelloML, we create a class for datasets so that it is easy to store data, and perform common dataset operations.
+
+First, we need to use the `HelloML` class to initialise the dataset object. We call it `mydata` here, but feel free to assign any name you like. 
 
 ```python
 from helloml import HelloDataset, HelloModel
@@ -8,12 +10,14 @@ from helloml import HelloDataset, HelloModel
 mydata = HelloDataset()
 ```
 
-We then tell the object where to find and load the desired dataset. Currently, only paths to CSV files are supported, and we recommending using this library on structured datasets (i.e. tabular data).
-```
+We then need to tell the object where to find the desired dataset, so that it can be loaded (i.e. saved in the machine's RAM for future use).
+```python
 mydata.load('path/to_your/data.csv')
 ```
 
-Using the class `HelloDataset`, we can perform a set of dataset operations.
+Currently, only paths to CSV files are supported, and we recommending using this library on structured datasets (i.e. tabular data).
+
+Now that our data is loaded, we can start engineering and cleaning the data in preparation for prediction.
 
 # Exploring the Dataset
 We can take a look into the dataset by running:

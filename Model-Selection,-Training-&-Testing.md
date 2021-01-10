@@ -11,9 +11,11 @@ Upon initialisation, the requirements of the model will be displayed. To avoid e
 
 These are based on the default `sklearn.linear_model.LogisticRegression`, `sklearn.tree.DecisionTreeClassifier` and `sklearn.neighbors.KNeighborsClassifier` models.
 
-# Tuning the Model's parameters
+# Tuning the Model's Parameters
 
-In the current version of HelloML, you can only tune 1 parameter for 1 model: the number of neighbours considered by the K-Nearest Neighbours model. This should be done before training, otherwise, the trained model will be overriden.
+Tuning model parameters can help with model performance. 
+
+In the current version of HelloML, you can only tune 1 parameter for 1 model: the number of neighbours considered by the K-Nearest Neighbours model. This should be done before training. Otherwise, the trained model will be overriden.
 
 For example, the model can be set to consider 3 nearest neighbours like so:
 ```python

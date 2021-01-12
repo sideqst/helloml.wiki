@@ -38,7 +38,7 @@ You can test your model's performance on the loaded dataset with the following:
 ```python
 mymodel.test(mydata)
 ```
-This will give you a quick idea of your model's performance by outputting its accuracy score (the % of predictions that were correct out of all predictions). Note that HelloML does not currently support outputting precision, recall, or the F<sub>1</sub> score (the harmonic mean of both precision and recall).
+This will give you a quick idea of how well your model performs by outputting its F1<sub>1</sub> score (the harmonic mean of recall and precision). Note that HelloML does not currently support outputting precision, recall, or accuracy.
 
 If you would like to change the dataset used for testing, simply load a different CSV file using 
 ```python
